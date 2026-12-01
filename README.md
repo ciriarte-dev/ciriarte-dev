@@ -79,9 +79,9 @@ Visual Studio · VS Code · IntelliJ IDEA · WebStorm · PyCharm · Rider · And
 
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=carlos.iriarte.dev@gmail.com"><img src="https://img.shields.io/badge/Email-carlos.iriarte.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 &nbsp;
+<a href="https://www.linkedin.com/in/carlos-iriarte-dev"><img src="https://img.shields.io/badge/LinkedIn-carlos--iriarte--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
 <a href="https://wa.me/59167507938"><img src="https://img.shields.io/badge/WhatsApp-%2B591%2067507938-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-iriarte-dev)
 
 ⭐ Thanks for visiting my profile!
-
 </div>
